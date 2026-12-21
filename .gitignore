@@ -32,3 +32,9 @@ Thumbs.db
 # Temporary files
 .tmp/
 .temp/
+
+# Local AI development tools
+.agents/
+.claude/
+AGENTS.md
+CLAUDE.md
